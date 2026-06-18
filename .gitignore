@@ -1,0 +1,31 @@
+# --- Secrets (NEVER commit) ---
+.env
+key.env
+*.secret
+
+# --- Numerai data (licensed, large — pulled via numerapi) ---
+data/
+*.parquet
+*.csv
+
+# --- Models / pickles / weights ---
+*.pkl
+*.model
+*.lgb
+*.bin
+
+# --- Logs ---
+*.log
+
+# --- Python ---
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.ipynb_checkpoints/
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+
+# --- OS ---
+.DS_Store
